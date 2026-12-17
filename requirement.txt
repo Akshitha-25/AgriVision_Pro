@@ -4,3 +4,5 @@ pandas
 Pillow
 opencv-python-headless
 tensorflow
+plotly
+ultralytics

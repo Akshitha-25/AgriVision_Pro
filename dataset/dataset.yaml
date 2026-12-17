@@ -1,0 +1,10 @@
+path: C:/Users/akshitha/OneDrive/Documents/Project5_Ag_Crop and weed detection/dataset
+train: train/images
+val: val/images
+test: test/images
+
+nc: 2
+
+names:
+  0: crop
+  1: weed
